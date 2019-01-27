@@ -8,3 +8,4 @@ Welcome to the AvrProgramming wiki!
 
 -c usbasp -p m8 -U flash:w:$(TargetDir)$(TargetName).hex:i
 
+**Youtube series:** https://www.youtube.com/watch?v=BPxgv2PXGw8&t=189s
